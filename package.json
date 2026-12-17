@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.run-upgrades",
   "version": "0.2.0",
-  "displayName": "Deucarian Run Upgrades",
+  "displayName": "KernKit Run Upgrades",
   "description": "Pure C# roguelite run upgrade core plus Unity authoring assets/providers for definitions, drafts, choices, prerequisites, exclusions, and snapshots.",
   "unity": "6000.3",
   "author": {
