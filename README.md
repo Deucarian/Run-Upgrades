@@ -1,4 +1,4 @@
-# Deucarian Run Upgrades
+# KernKit Run Upgrades
 
 ## Typed definition workflow
 
@@ -93,13 +93,13 @@ Do not use this package to take ownership of capabilities outside its `AGENTS.md
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Start from the package README sections above and the public runtime/editor APIs in this repository.
 
 ## Integrations
 
-Direct Deucarian package dependencies:
+Direct KernKit dependencies:
 
 - `com.deucarian.gameplay-foundation`
 - `com.deucarian.attacks`
@@ -125,7 +125,7 @@ git diff --check
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
 
